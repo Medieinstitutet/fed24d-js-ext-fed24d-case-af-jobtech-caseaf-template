@@ -1,37 +1,39 @@
-# Skapa en egen Platsbanken för ert drömscenario 
 
-Dokumentation om Arbetsförmedlingens öppna data finns på https://jobtechdev.se. All öppna data från arbetsförmedlingen och andra offentliga organisationen går även att hitta direkt på dataportal.se. 
-I detta dokument ges två förslag på användningsfall som vi tror är lämpliga för studenter som vill utveckla en applikation på riktig data. All data som är öppna data får vem som helst använda utan att fråga myndigheten om lov, så ingen är begränsad till de exempel vi ger.
+## 🎯 Project Goal
 
-Läs först igenom kom-igång hjälpen 
+Build a modern, customized version of **Platsbanken** (Sweden's job listing platform) using real-time and historical job data from **Arbetsförmedlingen’s open data APIs**. The application provides users with a clean, responsive interface to explore job listings and gain insights through visualizations.
 
--  [Övergripande dokumentation API:etJobSearch](https://jobtechdev.se/sv/components/jobsearch)
--  [Kom-igång guide](https://gitlab.com/arbetsformedlingen/education/education-api/-/blob/main/GETTING_STARTED.md)
+This project is intended as a student case scenario to practice API integration, data presentation, and frontend development using modern React tools and methodologies.
 
-## Prova att utforska datan med vår interaktiva tjänst 
+---
+## 🧠 Why We're Doing This
 
-Görs genom att öppna Swagger-sidan för API:et (för att enkelt testa olika endpoints i API:et och läsa dokumentation för respektive endpoint): Search job ads (jobtechdev.se) 
+- To gain hands-on experience working with **public APIs** and **real data**.
+- To apply **React development principles** like state management, routing, and context.
+- To explore **data visualization** (charts, graphs) to make data more accessible.
+- To implement a professional **design system** to streamline UI development.
+- To understand how to build reusable components and **custom hooks**.
 
-## Uppgift 
+---
 
-Använd endpoint https://jobsearch.api.jobtechdev.se/ för att använda/söka bland befintliga annonser. 
-Det går även bra att använda historiska annonser om ni vill jämföra aktuella annonser med hur det har sett ut tidigare. Detta api finns här: Historical job ads (jobtechdev.se)
+## 🧰 Tech Stack
 
-Om möjligt, använd en grafisk presentation av era resultat genom t.ex. stapeldiagram eller linjegrafer.
+- **React** (with hooks, context, routing)
+- **Fetch** for API calls
+- **Styled Components** (optional, bonus)
+- **Arbetsförmedlingen Design System** (https://designsystem.arbetsformedlingen.se/)
+- **Arbetsförmedlingen APIs**:
+  - [`/search`](https://jobsearch.api.jobtechdev.se/) (real-time job listings)
+  - [`/historical`](https://historical.api.jobtechdev.se/) (historical job data)
 
-**Observera**
-Er slutprodukt ska ej innehålla Arbetsförmedlingens logga eller färger. Anpassa gärna efter eget tycke och smak så att ni har en färgpalett och en god tanke bakom. 
+---
+**Client:** <br>![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 
-## Betygskriterier 
+## Authors
 
-### Need-to-have (G) 
-- Ni har hämtat data på ett strukturerat sätt med hjälp av antingen fetch eller axios. 
-- Ni har skapat en tjänst som ni använder för att hämta data. 
-- Ni använder react-koncept vi har pratat om för att göra datan tillgänglig (context, state, routing et.c.). 
-- Ni använder den syntax, namngivningsstandard samt skrivsätt som vi har lärt er.  
-- Ni använder designsystemet för presentation. 
+- [@Wiktor Okonski](https://github.com/PotoVic)
 
-### Nice-to-have (Extra bonus) 
-- Styled components (som drar nytta av designsystemet) 
-- Grafisk presentation av datat 
-- Användning av custom hook där det finns möjlighet
+- [@Therese Nielsen](https://github.com/thnielseen)
+
+- [@Emelie Wiberg](https://github.com/Erm0es)
+
