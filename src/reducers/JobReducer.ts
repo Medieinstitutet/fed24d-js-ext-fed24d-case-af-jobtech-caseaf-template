@@ -1,0 +1,38 @@
+import type { Job } from "../models/Job";
+
+export enum JobActionType {
+  SET,
+  ADD,
+  REMOVEADD,
+}
+
+export type JobAction =
+  | { type: JobActionType.SET; payload: Job[] }
+  | { type: JobActionType.ADD; payload: Job[] }
+  | { type: JobActionType.REMOVEADD; payload: string };
+
+export const JobReducer = (jobs: Job[], action: JobAction): Job[] => {
+  let updateJobList: Job[] = [...jobs];
+
+  switch (action.type) {
+    case JobActionType.SET:
+      updateJobList = action.payload;
+      break;
+
+    case JobActionType.ADD:
+      updateJobList = [...jobs, ...action.payload];
+      break;
+
+    case JobActionType.REMOVEADD:
+      updateJobList = jobs.map((j) =>
+        j.id === action.payload ? { ...j, isHidden: true } : j
+      );
+      break;
+
+    default:
+      return jobs;
+  }
+
+  localStorage.setItem("jobs", JSON.stringify(updateJobList));
+  return updateJobList;
+};
